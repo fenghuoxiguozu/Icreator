@@ -1,0 +1,12 @@
+﻿node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env.local
+.npm-cache/
+.npm-cache2/
+.npm-tmp/
+.DS_Store

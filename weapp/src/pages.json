@@ -1,0 +1,23 @@
+﻿{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "表情包创作"
+      }
+    },
+    {
+      "path": "pages/emoji-detail/index",
+      "style": {
+        "navigationBarTitleText": "可爱表情",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "表情包创作",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  }
+}
